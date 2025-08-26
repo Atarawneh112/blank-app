@@ -1,0 +1,43 @@
+.report-list-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.report-list-container h3 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report-table th, .report-table td {
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.report-table thead {
+    background-color: #f8f9fa;
+}
+
+.report-table th {
+    font-weight: 600;
+}
+
+.report-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.report-table tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+.error-message {
+    color: #d93025;
+}
